@@ -1,0 +1,25 @@
+views:
+  - type: table
+    name: 表格
+    filters:
+      and:
+        - file.inFolder("cloris/10  错题本")
+        - file.tags.contains("数学")
+    order:
+      - file.name
+      - tags
+      - 错误次数
+      - 做对次数
+      - 错因
+      - 难度
+      - 首次错误时间
+      - 最后错误时间
+      - 下次回顾
+    sort: []
+    columnSize:
+      file.name: 142
+      note.tags: 356
+      note.错因: 160
+      note.难度: 173
+      note.首次错误时间: 160
+      note.最后错误时间: 160

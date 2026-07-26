@@ -1,0 +1,11 @@
+views:
+  - type: table
+    name: 表格
+    filters:
+      and:
+        - file.folder.contains("知识点库")
+        - 学科.contains("数学")
+    order:
+      - file.name
+      - 学科
+      - tags
